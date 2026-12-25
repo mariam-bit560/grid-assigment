@@ -1,0 +1,58 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.collage-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(12, 1fr);
+    gap: 10px;
+    width: 720px;
+   height: 600px;       
+    margin: 12px;        
+    padding: 8px;
+    border: 2px solid #243831;
+    background: #ffffff;
+}
+
+
+.box {
+    background: greenyellow;
+    color: #ffffff;
+    display: grid;
+    place-items: center;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+
+
+
+/* სვეტი 1 (1 ბლოკი და გვაქვს 12 რიგი) */
+.b1 { grid-area: 1 / 1 / 13 / 2;}
+
+/* სვეტი 2 (2ბლოკი და 6-6 რიგი) */
+.b2 { grid-area: 1 / 2 / 7 / 3;}
+.b3 { grid-area: 7 / 2 / 13 / 3}
+
+/* სვეტი 3 (3 ბლოკი და 4-4 რიგი) */
+.b4 {grid-area: 1 / 3 / 5 / 4 ;}
+.b5 {grid-area: 5 / 3 / 9 / 4;}
+.b6 {grid-area: 9 / 3 / 13 / 4;}
+
+/* სვეტი 4 (4 ბლოკი და 3-3 რიგი) */
+.b7{grid-area: 1 / 4 / 4 / 5;}
+.b8{grid-area: 4 / 4 / 7 / 5;}
+.b9{grid-area: 7 / 4 / 10 / 5;}
+.b10{grid-area: 10 / 4 / 13 / 5;}
+
+/* სვეტი 5 (6 ბლოკი და 2-2 რიგი) */
+.b11 {grid-area: 1 / 5 / 3 / 6;}
+.b12 {grid-area: 3 / 5 / 5 / 6;}
+.b13 {grid-area: 5 / 5 / 7 / 6;}
+.b14 {grid-area: 7 / 5 / 9 / 6;}
+.b15 {grid-area: 9 / 5 / 11 / 6;}
+.b16 {grid-area: 11 / 5/ 13/ 6;}
+
